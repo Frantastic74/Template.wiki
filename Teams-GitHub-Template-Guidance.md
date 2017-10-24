@@ -8,7 +8,6 @@ Create Main or Heading 1, by typing # Heading, and the first header above is the
 #### Heading 4 
 ##### Heading 5  
 ###### Heading 6 
-
 ### Format Text elements and styles
 Apply the following formatting styles: 
 
@@ -17,24 +16,15 @@ Apply the following formatting styles:
 3. **_Bold & Italic_** - For a combo of bold and italic, use This is **_bold and italic_** text. 
 
 ### Lists 
-You can have numbered and bullet lists as shown earlier and in the menu options above. To create embedded lists, use dashes, or starts (- *) and 2 spaces before the dash or star (try to be consistent) 
+You can have numbered and bullet lists as shown earlier and in the menu options above. 
+To create embedded lists, use dashes (-), or stars (*) and 2 spaces before the dash or star (try to be consistent) 
 
 #### Example list: 
 - The Envisioning Kick-off guidance is for organizations that have deployed one of the 2 systems: 
   - Skype for Business online or hybrid, or, 
   - Microsoft Teams cloud 
 
-### Images
-![GitHub Logo](/images/logo.png)
-Format: ![Alt Text](url)
-
-###Links
-http://github.com - automatic!
-[GitHub](http://github.com)
-
-**EXAMPLE FROM JOURNEY - PING LOLA Source files** 
-![](media/guidance_SkypeforBusiness_image1.png)
-Pilot and rollout of Teams for collaboration. See [Pilot Teams with Skype for Business](pilot-essentials.md).
+### Images & LINKS - **ADDING CONTENT**
 
 ### Tables
 Tables
