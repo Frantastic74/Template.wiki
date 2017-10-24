@@ -1,4 +1,4 @@
-# Apply this template to Microsoft Teams GitHub content
+# Microsoft Teams Template for GitHub docs
 This is a template that mirrors the styles used in GitHub, the new destination of most Team’s web-based content.
 Anyone can have a GitHub account, and you can make private or public, which content you want to share. This guidance is more of how to use this style, in Word form, and also as a WYSIWYG by authoring in GitHub. 
 
@@ -28,7 +28,7 @@ You can have numbered and bullet lists as shown earlier and in the menu options 
 ![](media/guidance_SkypeforBusiness_image1.png)
 Pilot and rollout of Teams for collaboration. See [Pilot Teams with Skype for Business](pilot-essentials.md).
 
-## Tables
+### Tables
 Tables
 You can create tables by assembling a list of words and dividing them with hyphens - (for the first row), and then separating each column with a pipe (|:)
 
