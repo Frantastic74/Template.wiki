@@ -24,7 +24,15 @@ You can have numbered and bullet lists as shown earlier and in the menu options 
   - Skype for Business online or hybrid, or, 
   - Microsoft Teams cloud 
 
-### Links
+### Images
+![GitHub Logo](/images/logo.png)
+Format: ![Alt Text](url)
+
+###Links
+http://github.com - automatic!
+[GitHub](http://github.com)
+
+**EXAMPLE FROM JOURNEY - PING LOLA Source files** 
 ![](media/guidance_SkypeforBusiness_image1.png)
 Pilot and rollout of Teams for collaboration. See [Pilot Teams with Skype for Business](pilot-essentials.md).
 
@@ -49,6 +57,6 @@ Enable the following typographer options to see results.
 >>   by using additional greater-than signs right next to each other
 >>>    or with spaces between arrow
 
-
+Example image I made 
 > ![Unicorn](https://github.com/unicorn.png)
 
